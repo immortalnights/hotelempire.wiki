@@ -34,6 +34,7 @@ Features
     * beauty parlour
     * onsite parking
     * room service
+    * room safe
 * room management
     * quality
     * type
